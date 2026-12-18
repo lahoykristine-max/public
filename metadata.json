@@ -1,0 +1,8 @@
+{
+  "name": "WordKinds",
+  "description": "AI-powered motivational and personal growth companion for everyone. Words That Inspire. Lives That Grow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
